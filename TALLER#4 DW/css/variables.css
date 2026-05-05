@@ -1,0 +1,94 @@
+/* ═══════════════════════════════════════════
+   VARIABLES — Design Tokens
+   VOID Electronic Festival
+═══════════════════════════════════════════ */
+
+:root {
+  /* ── Colors ── */
+  --clr-bg:          #050507;
+  --clr-surface:     #0d0d12;
+  --clr-surface-2:   #141420;
+  --clr-border:      rgba(255, 255, 255, 0.08);
+
+  --clr-accent:      #ffffff;        /* acid green */
+  --clr-accent-dim:  rgba(200, 255, 0, 0.12);
+  --clr-accent-glow: rgba(200, 255, 0, 0.35);
+
+  --clr-pink:        #ff2d78;
+  --clr-pink-dim:    rgba(255, 45, 120, 0.15);
+
+  --clr-text:        #f0f0f0;
+  --clr-text-muted:  #7a7a8c;
+  --clr-white:       #ffffff;
+
+  /* ── Typography ── */
+  --ff-display:      'Bebas Neue', sans-serif;
+  --ff-heading:      'Syne', sans-serif;
+  --ff-body:         'DM Mono', monospace;
+
+  --fs-xs:   0.625rem;   /* 10px */
+  --fs-sm:   0.75rem;    /* 12px */
+  --fs-base: 0.875rem;   /* 14px */
+  --fs-md:   1rem;       /* 16px */
+  --fs-lg:   1.25rem;    /* 20px */
+  --fs-xl:   1.5rem;     /* 24px */
+  --fs-2xl:  2rem;       /* 32px */
+  --fs-3xl:  3rem;       /* 48px */
+  --fs-4xl:  4.5rem;     /* 72px */
+  --fs-5xl:  7rem;       /* 112px */
+  --fs-6xl:  10rem;      /* 160px */
+
+  --fw-light:   300;
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-bold:    700;
+  --fw-black:   800;
+
+  --lh-tight:  1;
+  --lh-snug:   1.2;
+  --lh-normal: 1.5;
+  --lh-loose:  1.8;
+
+
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+ 
+  --container-max: 1280px;
+  --container-pad: var(--space-6);
+
+
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+
+
+  --shadow-glow-accent: 0 0 30px var(--clr-accent-glow);
+  --shadow-glow-pink:   0 0 30px rgba(255, 45, 120, 0.4);
+  --shadow-card:        0 4px 40px rgba(0, 0, 0, 0.6);
+
+
+  --transition-fast:   150ms ease;
+  --transition-base:   300ms ease;
+  --transition-slow:   600ms ease;
+  --transition-spring: 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+
+  --z-base:    1;
+  --z-above:   10;
+  --z-modal:   100;
+  --z-nav:     200;
+  --z-cursor:  9999;
+}

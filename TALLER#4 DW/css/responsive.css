@@ -1,0 +1,153 @@
+
+
+@media (max-width: 1024px) {
+  .tickets__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  :root {
+    --container-pad: var(--space-5);
+  }
+
+  section {
+    padding-block: var(--space-16);
+  }
+
+  /* Nav */
+  .nav__menu {
+    position: fixed;
+    inset: 0;
+    background: rgba(5,5,7,0.97);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--transition-base);
+    z-index: calc(var(--z-nav) - 1);
+  }
+
+  .nav__menu.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .nav__menu .nav__link {
+    font-size: var(--fs-2xl);
+    letter-spacing: 0.08em;
+  }
+
+  .nav__hamburger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .hero__meta {
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  /* Lineup */
+  .artists-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .artist-card--headliner {
+    grid-column: 1;
+  }
+
+  /* Gallery */
+  .gallery__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery__item--wide {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+  }
+
+  .gallery__item--tall {
+    grid-row: span 1;
+    aspect-ratio: 1;
+  }
+
+  /* Countdown */
+  .countdown {
+    gap: var(--space-4);
+  }
+
+  .countdown__num {
+    font-size: var(--fs-2xl);
+  }
+
+  /* Tickets */
+  .tickets__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  /* Footer */
+  .footer__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-5);
+  }
+}
+
+/* ── Small mobile (≤ 480px) ── */
+@media (max-width: 480px) {
+  .section-title {
+    font-size: var(--fs-3xl);
+  }
+
+  .gallery__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery__item--wide,
+  .gallery__item--tall {
+    grid-column: 1;
+    grid-row: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .tabs {
+    gap: var(--space-1);
+  }
+
+  .tab {
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--fs-xs);
+  }
+}
+
+/* ── Reduce motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .cursor, .cursor-trail {
+    display: none;
+  }
+}
